@@ -1,6 +1,6 @@
 Nestings are concerned with JavaFX properties. The core API provides awesome capabilities but misses a pleasant way to interact with properties which are hidden in a more complex object hierarchy. Nestings solve this.
 
-The feature's [concept is described below](#concept) before an [example](#example) demonstrates its use. More examples can be found in a [demo file in the code](/CodeFX-org/LibFX/blob/master/src/demo/java/org/codefx/libfx/nesting/NestedDemo.java). The packages and classes provide further documentation. The best entry point is the comment on the package [`nesting`](/CodeFX-org/LibFX/blob/master/src/main/java/org/codefx/libfx/nesting/package-info.java).
+The feature's [concept is described below](#concept) before an [example](#example) demonstrates its use. More examples can be found in a [demo file in the code](/CodeFX-org/LibFX/blob/master/src/demo/java/org/codefx/libfx/nesting/NestedDemo.java). The packages and classes provide further documentation. The best entry point is the comment on the package [`nesting`](http://libfx.codefx.org/javadoc/index.html?org/codefx/libfx/nesting/package-summary.html).
 
 
 ## Concept
