@@ -48,11 +48,21 @@ DoubleProperty currentEmployeesSalary = Nestings
 slider.valueProperty().bindBidirectional(currentEmployeesSalary);
 ```
 
+It is even more readable with [method references](http://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html):
+
+``` Java
+DoubleProperty currentEmployeesSalary = Nestings
+	.on(currentEmployeeProperty)
+	.nestDouble(Employee::salaryProperty)
+	.buildProperty();
+slider.valueProperty().bindBidirectional(currentEmployeesSalary);
+```
+
 To add a listener to the ZIP code property:
 
 ``` Java
 Nestings.on(currentEmployeeProperty)
-	.nest(employee -> employee.addressProperty())
-	.nest(address -> address.zipProperty())
+	.nest(Employee::addressProperty)
+	.nest(Address::zipProperty)
 	.addChangeListener(myListener);
 ```
