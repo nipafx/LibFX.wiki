@@ -1,6 +1,6 @@
 This feature mitigates the problems caused by the fact that Java 8's [`Optional` is not serializable](http://blog.codefx.org/jdk/dev/why-isnt-optional-serializable/).
 
-After describing the [concept](#concept) some [examples](#examples) are given. More can be found in the self-contained demo. The comment on `SerializableOptional` gives a detailed explanation of how it can be used.
+After describing the [concept](#concept) some [examples](#examples) are given. More can be found in the [self-contained demo](https://github.com/CodeFX-org/LibFX/blob/master/src/demo/java/org/codefx/libfx/serialization/SerializableOptionalDemo.java). The [comment on `SerializableOptional`](http://libfx.codefx.org/javadoc/org/codefx/libfx/serialization/SerializableOptional.html) gives a detailed explanation of how it can be used.
 
 ## Concept
 
