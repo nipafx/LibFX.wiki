@@ -1,6 +1,6 @@
 This feature is concerned with adding a listener to JavaFX' [`WebView`](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/web/WebView.html) which gets called when the user interacts with hyperlinks.
 
-The feature's [concept is described below](#concept) before [examples](#examples) demonstrates its use. A small, self-contained demo showcases it in action. There is also an explanatory comment on the package `webview`.
+The feature's [concept is described below](#concept) before [examples](#examples) demonstrates its use. A [self-contained demo](https://github.com/CodeFX-org/LibFX/blob/master/src/demo/java/org/codefx/libfx/control/ControlPropertyListenerDemo.java) showcases it in action. There is also an explanatory comment on the package [`org.codefx.libfx.control.webview`](http://libfx.codefx.org/javadoc/org/codefx/libfx/control/webview/package-summary.html).
 
 ## Concept
 
