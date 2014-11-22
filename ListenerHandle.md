@@ -22,7 +22,8 @@ ChangeListener<String> listener;
 ListenerHandle initiallyAttachedHandle =
 		ListenerHandles.createAttached(property, listener);
 
-// it is also possible to create a handle without immediately adding the listener
+// it is also possible to create a handle
+// without immediately adding the listener
 ListenerHandle initiallyDetachedHandle =
 		ListenerHandles.createDetached(property, listener);
 ```
@@ -36,8 +37,8 @@ MyCustomListener customListener = new MyCustomListener();
 // use 'ListenerHandles' to get a 'ListenerHandleBuilder'
 ListenerHandles
 		.createFor(customObservable, customListener)
-		.onAttach((observable, listener) -> observable.doTheAdding(listener))
-		.onDetach((observable, listener) -> observable.doTheRemoving(listener))
+		.onAttach((obs, listener) -> obs.doTheAdding(listener))
+		.onDetach((obs, listener) -> obs.doTheRemoving(listener))
 		.buildAttached();
 ```
 
