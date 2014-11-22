@@ -35,8 +35,8 @@ WebViews.addHyperlinkListener(
 In order to detach and reattach a listener the returned [listener handle](https://github.com/CodeFX-org/LibFX/wiki/ListenerHandle) can be used:
 
 ``` Java
-WebViewHyperlinkListenerHandle printingListener = WebViews
-		.addHyperlinkListener(webView, this::printEvent);
+WebViewHyperlinkListenerHandle printingListener = 
+		WebViews.addHyperlinkListener(webView, this::printEvent);
 
 // code...
 
