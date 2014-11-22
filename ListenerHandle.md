@@ -8,7 +8,7 @@ In the easy case, a listener is added to an observable instance and is never rem
 
 With listener handles it is enough to hold on to the handle. The interface `ListenerHandle` provides two simple methods, namely `attach()` and `detach()`, which either add or remove the listener.
 
-All LibFX features are aware of listener handles and return them wherever possible. The utility class `ListenerHandles` allows to create them for all JavaFX' observables. For other cases the `ListenerHandleBuilder` can be used to create a handle which executes attach and detach operations specified during construction.
+All **LibFX** features are aware of listener handles and return them wherever possible. The utility class `ListenerHandles` allows to create them for all JavaFX' observables. For other cases the `ListenerHandleBuilder` can be used to create a handle which executes attach and detach operations specified during construction.
 
 ## Examples
 
