@@ -1,6 +1,6 @@
 This feature is concerned with the property map of JavaFX controls. The map is used by the control to provide a back door which allows its skin and behavior to change its state. ControlPropertyListener makes creating and handling of the necessary map listeners easier and more readable.
 
-The feature's [concept is described below](#concept) before [examples](#examples) demonstrate its use. More examples can be found in a [demo file in the code](https://github.com/CodeFX-org/LibFX/blob/master/src/demo/java/org/codefx/libfx/control/ControlPropertyListenerDemo.java). The packages and classes provide further documentation. The best entry point is the comment on the package [`org.codefx.libfx.control.properties`](http://libfx.codefx.org/javadoc/).
+The feature's [concept is described below](#concept) before [examples](#examples) demonstrate its use. More examples can be found in a [demo file in the code](https://github.com/CodeFX-org/LibFX/blob/master/src/demo/java/org/codefx/libfx/control/ControlPropertyListenerDemo.java). The packages and classes provide further documentation. The best entry point is the comment on the package [`org.codefx.libfx.control.properties`](http://libfx.codefx.org/javadoc/org/codefx/libfx/control/properties/package-summary.html).
 
 ## Concept
 
