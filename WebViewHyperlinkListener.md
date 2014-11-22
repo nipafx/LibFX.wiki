@@ -25,16 +25,18 @@ WebViews.addHyperlinkListener(webView, eventPrintingListener);
 If a listener should only be called for one event type, a filter can be used when adding it:
 
 ``` Java
-WebViewHyperlinkListener activationCancelingListener = this::cancelSomeActivations;
+WebViewHyperlinkListener activationCancelingListener =
+		this::cancelSomeActivations;
 WebViews.addHyperlinkListener(
-		webView, activationCancelingListener, HyperlinkEvent.EventType.ACTIVATED);
+		webView, activationCancelingListener,
+		HyperlinkEvent.EventType.ACTIVATED);
 ```
 
 In order to detach and reattach a listener the returned [listener handle](https://github.com/CodeFX-org/LibFX/wiki/ListenerHandle) can be used:
 
 ``` Java
-WebViewHyperlinkListenerHandle printingListener = WebViews.addHyperlinkListener(
-		webView, this::printEvent);
+WebViewHyperlinkListenerHandle printingListener = WebViews
+		.addHyperlinkListener(webView, this::printEvent);
 
 // code...
 
