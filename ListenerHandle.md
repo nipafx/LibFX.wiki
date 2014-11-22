@@ -1,6 +1,6 @@
 This feature provides a way to add and remove listeners to/from observables without keeping a reference to both.
 
-The feature's [concept is described below](#concept) before [examples](#examples) demonstrates its use. A small, self-contained demo showcases it. The comment on the package `handle` provides further documentation and the main types to access this feature are `ListenerHandle` and `ListenerHandles`.
+The feature's [concept is described below](#concept) before [examples](#examples) demonstrates its use. A [small, self-contained demo](https://github.com/CodeFX-org/LibFX/blob/master/src/demo/java/org/codefx/libfx/listener/handle/ListenerHandleDemo.java) showcases it. The comment on the package [`org.codefx.libfx.listener.handle`](http://libfx.codefx.org/javadoc/org/codefx/libfx/listener/handle/package-summary.html) provides further documentation and the main types to access this feature are [`ListenerHandle`](http://libfx.codefx.org/javadoc/org/codefx/libfx/listener/handle/ListenerHandle.html) and [`ListenerHandles`](http://libfx.codefx.org/javadoc/org/codefx/libfx/listener/handle/ListenerHandles.html).
 
 ## Concept
 
