@@ -1,6 +1,6 @@
 This feature is concerned with adding a listener to JavaFX' [`WebView`](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/web/WebView.html) which gets called when the user interacts with hyperlinks.
 
-The feature's [concept is described below](#concept) before an [example](#example) demonstrates its use. A small, self-contained demo showcases it in action. There is also an explanatory comment on the package `webview`.
+The feature's [concept is described below](#concept) before [examples](#examples) demonstrates its use. A small, self-contained demo showcases it in action. There is also an explanatory comment on the package `webview`.
 
 ## Concept
 
@@ -8,9 +8,9 @@ JavaFX contains a `WebView`, which is basically a small browser. Unfortunately i
 
 This feature remedies the situation. It provides an interface `WebViewHyperlinkListener`, which is very similar to Swing's [`HyperlinkListener`](https://docs.oracle.com/javase/8/docs/api/javax/swing/event/HyperlinkListener.html) and also processes a [`HyperlinkEvent`](https://docs.oracle.com/javase/8/docs/api/javax/swing/event/HyperlinkEvent.html). The only difference is that its return value can prevent the `WebView` from further processing the event.
 
-Listeners are added by calling the corresponding methods on the utility class `WebViews`. This feature is aware of `ListenerHandle`s and those methods return such instances.
+Listeners are added by calling the corresponding methods on the utility class `WebViews`. They are aware of [ListenerHandles](https://github.com/CodeFX-org/LibFX/wiki/ListenerHandle) return such instances.
 
-## Example
+## Examples
 
 Let's create a listener which prints the hyperlink event to the console:
 
@@ -30,7 +30,7 @@ WebViews.addHyperlinkListener(
 		webView, activationCancelingListener, HyperlinkEvent.EventType.ACTIVATED);
 ```
 
-In order to detach and reattach a listener the returned listener handle can be used:
+In order to detach and reattach a listener the returned [listener handle](https://github.com/CodeFX-org/LibFX/wiki/ListenerHandle) can be used:
 
 ``` Java
 WebViewHyperlinkListenerHandle printingListener = WebViews.addHyperlinkListener(
