@@ -8,7 +8,7 @@ JavaFX contains a `WebView`, which is basically a small browser. Unfortunately i
 
 This feature remedies the situation. It provides an interface `WebViewHyperlinkListener`, which is very similar to Swing's [`HyperlinkListener`](https://docs.oracle.com/javase/8/docs/api/javax/swing/event/HyperlinkListener.html) and also processes a [`HyperlinkEvent`](https://docs.oracle.com/javase/8/docs/api/javax/swing/event/HyperlinkEvent.html). The only difference is that its return value can prevent the `WebView` from further processing the event.
 
-Listeners are added by calling the corresponding methods on the utility class `WebViews`. They are aware of [ListenerHandles](https://github.com/CodeFX-org/LibFX/wiki/ListenerHandle) return such instances.
+Listeners are added by calling the corresponding methods on the utility class `WebViews`. They are aware of [ListenerHandles](https://github.com/CodeFX-org/LibFX/wiki/ListenerHandle) and return such instances.
 
 ## Examples
 
