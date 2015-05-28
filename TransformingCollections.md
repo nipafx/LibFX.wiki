@@ -1,7 +1,3 @@
-:boom: **UPCOMING FEATURE** :boom:
-
-***
-
 Transforming collections are a view onto another collection, making it appear to be of a different parametric type. This can be used to remove optionality from a collection or substitute `equals` and `hashCode`.
 
 The feature's [concept is described below](#concept) before [examples](#examples) demonstrates its use. A set of [small, self-contained demos](https://github.com/CodeFX-org/LibFX/tree/master/src/demo/java/org/codefx/libfx/collection/transform) showcases it. The comment on the package [`org.codefx.libfx.collection.transform`](http://libfx.codefx.org/javadoc/org/codefx/libfx/collection/transform/package-summary.html) provides further documentation. The main types to start using this feature are:
