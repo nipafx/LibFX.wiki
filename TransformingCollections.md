@@ -38,10 +38,11 @@ Let's use a `TransformingSet` to view a set of strings, which we know to only co
 
 ```java
 Set<String> innerSet = new HashSet<>();
-Set<Integer> transformingSet = new TransformingSet<>(
-	innerSet,
-	String.class, Integer::parseInt,
-	Integer.class, Object::toString);
+Set<Integer> transformingSet = TransformingCollectionBuilder
+	.forInnerAndOuterType(String.class, Integer.class)
+	.toOuter(Integer::parseInt)
+	.toInner(Object::toString)
+	.transformSet(innerSet);
 // both sets are initially empty: "[] ~ []"
 
 // now let's add some elements to the inner set	
@@ -60,12 +61,11 @@ transformingSet.remove(1);
 Let’s say you want to use strings as set elements but for comparison you are only interested in their length:
 
 ```java
-Set<String> lengthSet = EqualityTransformingSet
-	.withElementType(String.class)
-	.withInnerSet(new HashSet<Object>())
-	.withEquals((a, b) -> a.length != b.length)
+lengthSet = EqualityTransformingCollectionBuilder
+	.forType(String.class)
+	.withEquals((a, b) -> a.length() == b.length())
 	.withHash(String::length)
-	.build();
+	.buildSet();
 
 lengthSet.add("a");
 lengthSet.add("b");
