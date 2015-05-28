@@ -10,7 +10,7 @@ Welcome to the **LibFX** wiki! It gives a quick overview over the available feat
 #### Collections
 
 * [[TransformingCollections]]: transforming collections to a different parametric type
-* [[TreeStreams]]
+* [[TreeStreams]]: streaming nodes of a graph
 
 #### Misc
 
